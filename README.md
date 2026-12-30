@@ -225,10 +225,12 @@ The application will start on the default Spring Boot port unless configured oth
 
 ## API Overview
 
-| Method | Endpoint | Description |
+| HTTP Method | Endpoint | Description |
 |---|---|---|
 | POST | `/api/auth/register` | Register a new user |
-| POST | `/api/auth/login` | Authenticate a user and generate an access token |
+| POST | `/api/auth/login` | Authenticate a user and generate a JWT access token |
+| GET | `/health` | Check application health and verify that NeoBank is running |
+| POST | `/payments` | Create a payment record with sender, receiver, and amount details |
 
 Authenticated endpoints require a JWT in the Authorization header:
 
