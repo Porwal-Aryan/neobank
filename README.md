@@ -264,10 +264,6 @@ The following functionality is planned for future development:
 
 ## Project Status
 
-The initial backend foundation, user authentication, JWT implementation, and stateless Spring Security configuration have been implemented.
+The initial backend foundation, user authentication, JWT implementation, exception handling and stateless Spring Security configuration have been implemented.
 
 Account management, complete payment processing, and additional production-oriented features remain under development.
-
----
-
-**Note:** This project is intended for learning and demonstrating backend engineering concepts. It is not a production-ready banking or financial application.
